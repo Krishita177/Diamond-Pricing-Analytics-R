@@ -1,0 +1,55 @@
+# Raw datasets
+data/
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# RStudio settings
+.Rproj.user/
+
+# Environment and sensitive files
+.Renviron
+.env
+
+# R package environments
+renv/library/
+renv/staging/
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+.Rtmp*
+*.tmp
+*.log
+~$*.xlsx# Raw datasets
+data/
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# RStudio settings
+.Rproj.user/
+
+# Environment and sensitive files
+.Renviron
+.env
+
+# R package environments
+renv/library/
+renv/staging/
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+.Rtmp*
+*.tmp
+*.log
+~$*.xlsx
